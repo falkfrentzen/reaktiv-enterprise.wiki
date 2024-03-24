@@ -1,0 +1,11 @@
+This is a library that aims to address issues that arise when developing powerful enterprise apps with typescript and React. Support for other frameworks might follow. We also provide documentation for issues, that cannot be solved by this library. 
+
+To be specific, this library aims to alleviate these problems, which are documented in more detail in this wiki:
+- caching of data, that is used in several composite data structures, distributed in several parts of an application.#
+- data synchronization between windows and devices
+- data reactivity and live updates
+- data historization
+- complex data models with many relations
+- multi-tab contexts (like tabs in a browser)
+- roles and privileges
+- data privacy compliance & e2e encryption
