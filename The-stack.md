@@ -13,4 +13,5 @@ Turborepo
 ## Auth
 Lucia
 
-##
+## Server
+tRPC, Express, tRPC Open API
