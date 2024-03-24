@@ -10,3 +10,4 @@ To be specific, this library aims to alleviate these following challenges, which
 - multi-tab contexts (like tabs in a browser)
 - roles and privileges
 - data privacy compliance & e2e encryption
+- offering extensibility through third-party plugins
