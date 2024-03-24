@@ -15,3 +15,6 @@ Lucia
 
 ## Server
 tRPC, Express, tRPC Open API
+
+## Searching capability
+ElasticSearch
